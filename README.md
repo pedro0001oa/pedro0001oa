@@ -15,5 +15,9 @@ Estudande de cybersecurity e amante de tecnologias.
 -[Projetos](./projetos/)
 
 ## Contatos
--Linkedln:
--Email: 
+-Linkedln:www.linkedin.com/in/pedro-henrique-191382427
+
+
+
+
+-Email: pedrotorquato13@gmail.com
