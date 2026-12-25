@@ -1,18 +1,28 @@
 # Ola, me chamo Pedro.
 
-Estudande de cybersecurity e amante de tecnologias.
+Estudande de cybersecurity e amante de tecnologias em geral
 
 
 ## Estudando agora
 
 - Pentesting/Red Tean
-- Ataques na web
-
+- Web
 
 ## Portfolio
 -[CTFs e salas](./ctfs/)
 -[Certificados](./certificados/)
 -[Projetos](./projetos/)
+
+
+
+## Plataformas
+
+Tryhackme: pedrinnnnxzd
+
+HackTheBox: pedrooo01
+
+
+
 
 ## Contatos
 -Linkedln:www.linkedin.com/in/pedro-henrique-191382427
